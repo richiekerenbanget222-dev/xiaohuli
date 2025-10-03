@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact - Website 3 Halaman</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1>Hubungi Kami</h1>
+    <form onsubmit="submitForm(event)">
+      <label>Nama:</label><br>
+      <input type="text" id="name" required><br><br>
+
+      <label>Email:</label><br>
+      <input type="email" id="email" required><br><br>
+
+      <label>Pesan:</label><br>
+      <textarea id="message" rows="5" required></textarea><br><br>
+
+      <button type="submit">Kirim</button>
+    </form>
+  </div>
+
+  <footer>
+    &copy; 2025 Website 3 Halaman. Semua hak dilindungi.
+  </footer>
+
+  <script>
+    function submitForm(e) {
+      e.preventDefault();
+      alert("Terima kasih, pesan Anda telah terkirim!");
+    }
+  </script>
+</body>
+</html>
